@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "data": {
     "LEVI": {
       "trend": "買い優勢",
@@ -41315,6 +41315,13 @@
           "prior_pt": 102.0
         }
       ]
+    },
+    "AMEX": {
+      "trend": "動きなし",
+      "net_shares": 0,
+      "transactions": [],
+      "buybacks": [],
+      "upgrades_downgrades": []
     }
   }
 }
