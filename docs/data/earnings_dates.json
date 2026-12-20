@@ -786,7 +786,7 @@
       "prev": "2026-12-17"
     },
     "DRI": {
-      "next": "2026-12-18",
+      "next": "2027-03-25",
       "prev": "2026-12-18"
     },
     "COST": {
@@ -794,7 +794,7 @@
       "prev": "2026-12-10"
     },
     "CCL": {
-      "next": "2026-12-18",
+      "next": "2027-03-29",
       "prev": "2026-12-18"
     },
     "MU": {
@@ -834,19 +834,19 @@
       "target_low": 20.0
     },
     "PEP": {
-      "trailing": 17.5,
+      "trailing": 17.2,
       "forward": 16.3,
       "analysts": 22,
-      "target_mean": 141.18,
+      "target_mean": 141.55,
       "target_median": 140.5,
       "target_high": 165.0,
       "target_low": 106.0
     },
     "DAL": {
-      "trailing": 16.3,
-      "forward": 10.9,
+      "trailing": 16.0,
+      "forward": 11.0,
       "analysts": 24,
-      "target_mean": 102.11,
+      "target_mean": 101.78,
       "target_median": 104.3,
       "target_high": 125.0,
       "target_low": 53.0
@@ -854,8 +854,8 @@
     "C": {
       "trailing": 10.8,
       "forward": 8.4,
-      "analysts": 23,
-      "target_mean": 147.67,
+      "analysts": 24,
+      "target_mean": 148.02,
       "target_median": 150.0,
       "target_high": 170.0,
       "target_low": 127.0
@@ -864,13 +864,13 @@
       "trailing": 11.8,
       "forward": 11.1,
       "analysts": 21,
-      "target_mean": 1013.86,
+      "target_mean": 1010.52,
       "target_median": 1000.0,
       "target_high": 1250.0,
       "target_low": 730.0
     },
     "JPM": {
-      "trailing": 12.8,
+      "trailing": 12.6,
       "forward": 11.9,
       "analysts": 24,
       "target_mean": 371.83,
@@ -890,9 +890,9 @@
     "WFC": {
       "trailing": 11.0,
       "forward": 9.8,
-      "analysts": 25,
-      "target_mean": 96.84,
-      "target_median": 96.0,
+      "analysts": 26,
+      "target_mean": 97.15,
+      "target_median": 97.0,
       "target_high": 108.0,
       "target_low": 79.0
     },
@@ -909,13 +909,13 @@
       "trailing": 35.4,
       "forward": 22.4,
       "analysts": 16,
-      "target_mean": 1967.44,
-      "target_median": 2028.29,
-      "target_high": 2805.0,
-      "target_low": 825.57
+      "target_mean": 1960.03,
+      "target_median": 2027.86,
+      "target_high": 2804.4,
+      "target_low": 825.39
     },
     "BLK": {
-      "trailing": 25.2,
+      "trailing": 24.9,
       "forward": 17.2,
       "analysts": 18,
       "target_mean": 1372.78,
@@ -927,13 +927,13 @@
       "trailing": 13.3,
       "forward": 12.3,
       "analysts": 22,
-      "target_mean": 209.82,
-      "target_median": 204.0,
+      "target_mean": 208.91,
+      "target_median": 202.0,
       "target_high": 262.0,
       "target_low": 185.0
     },
     "JNJ": {
-      "trailing": 38.6,
+      "trailing": 38.4,
       "forward": 22.6,
       "analysts": 22,
       "target_mean": 286.12,
@@ -942,16 +942,16 @@
       "target_low": 220.0
     },
     "UAL": {
-      "trailing": 9.8,
-      "forward": 8.7,
+      "trailing": 9.6,
+      "forward": 8.6,
       "analysts": 23,
-      "target_mean": 151.39,
+      "target_mean": 151.65,
       "target_median": 150.0,
       "target_high": 203.0,
       "target_low": 98.0
     },
     "TSM": {
-      "trailing": 23.0,
+      "trailing": 23.1,
       "forward": 15.2,
       "analysts": 20,
       "target_mean": 592.09,
@@ -978,7 +978,7 @@
       "target_low": 64.67
     },
     "UNH": {
-      "trailing": 19.8,
+      "trailing": 19.9,
       "forward": 14.7,
       "analysts": 26,
       "target_mean": 465.46,
@@ -987,7 +987,7 @@
       "target_low": 354.03
     },
     "GE": {
-      "trailing": 38.8,
+      "trailing": 37.9,
       "forward": 36.4,
       "analysts": 22,
       "target_mean": 377.36,
@@ -999,13 +999,13 @@
       "trailing": 10.5,
       "forward": 7.2,
       "analysts": 22,
-      "target_mean": 250.61,
+      "target_mean": 249.29,
       "target_median": 250.0,
       "target_high": 290.0,
-      "target_low": 213.36
+      "target_low": 196.0
     },
     "ABT": {
-      "trailing": 39.2,
+      "trailing": 38.7,
       "forward": 17.7,
       "analysts": 27,
       "target_mean": 119.35,
@@ -1014,7 +1014,7 @@
       "target_low": 100.0
     },
     "NFLX": {
-      "trailing": 17.8,
+      "trailing": 17.5,
       "forward": 16.4,
       "analysts": 44,
       "target_mean": 83.24,
@@ -1026,16 +1026,16 @@
       "trailing": 20.3,
       "forward": 17.9,
       "analysts": 28,
-      "target_mean": 360.29,
+      "target_mean": 361.36,
       "target_median": 362.5,
       "target_high": 425.0,
       "target_low": 257.0
     },
     "HAL": {
-      "trailing": 12.4,
+      "trailing": 12.0,
       "forward": 10.0,
       "analysts": 25,
-      "target_mean": 43.04,
+      "target_mean": 43.08,
       "target_median": 43.0,
       "target_high": 51.0,
       "target_low": 29.0
@@ -1050,7 +1050,7 @@
       "target_low": 114.0
     },
     "DHR": {
-      "trailing": 38.6,
+      "trailing": 38.8,
       "forward": 25.0,
       "analysts": 22,
       "target_mean": 263.05,
@@ -1059,7 +1059,7 @@
       "target_low": 220.0
     },
     "SCHW": {
-      "trailing": 15.9,
+      "trailing": 15.7,
       "forward": 12.0,
       "analysts": 22,
       "target_mean": 116.09,
@@ -1077,7 +1077,7 @@
       "target_low": 76.0
     },
     "MMM": {
-      "trailing": 27.7,
+      "trailing": 27.1,
       "forward": 18.7,
       "analysts": 17,
       "target_mean": 193.84,
@@ -1104,20 +1104,20 @@
       "target_low": 590.0
     },
     "T": {
-      "trailing": 12.6,
+      "trailing": 12.2,
       "forward": 9.1,
       "analysts": 22,
-      "target_mean": 27.36,
+      "target_mean": 27.5,
       "target_median": 26.75,
       "target_high": 34.0,
       "target_low": 19.0
     },
     "NTRS": {
-      "trailing": 12.2,
+      "trailing": 12.1,
       "forward": 11.9,
       "analysts": 14,
-      "target_mean": 180.57,
-      "target_median": 180.0,
+      "target_mean": 179.5,
+      "target_median": 179.0,
       "target_high": 194.0,
       "target_low": 158.0
     },
@@ -1125,7 +1125,7 @@
       "trailing": 437.0,
       "forward": 181.7,
       "analysts": 43,
-      "target_mean": 406.72,
+      "target_mean": 406.91,
       "target_median": 430.0,
       "target_high": 600.0,
       "target_low": 128.11
@@ -1158,7 +1158,7 @@
       "target_low": 174.0
     },
     "TXN": {
-      "trailing": 38.9,
+      "trailing": 37.7,
       "forward": 25.5,
       "analysts": 29,
       "target_mean": 341.55,
@@ -1169,8 +1169,8 @@
     "AAL": {
       "trailing": null,
       "forward": 11.4,
-      "analysts": 23,
-      "target_mean": 15.66,
+      "analysts": 24,
+      "target_mean": 15.59,
       "target_median": 15.0,
       "target_high": 24.0,
       "target_low": 6.1
@@ -1185,7 +1185,7 @@
       "target_low": 118.0
     },
     "LMT": {
-      "trailing": 21.3,
+      "trailing": 20.7,
       "forward": 18.0,
       "analysts": 24,
       "target_mean": 660.12,
@@ -1197,10 +1197,10 @@
       "trailing": null,
       "forward": 32.8,
       "analysts": 42,
-      "target_mean": 87.52,
+      "target_mean": 86.81,
       "target_median": 84.0,
       "target_high": 160.0,
-      "target_low": 60.0
+      "target_low": 50.0
     },
     "NEM": {
       "trailing": 12.3,
@@ -1215,7 +1215,7 @@
       "trailing": 12.8,
       "forward": 9.4,
       "analysts": 22,
-      "target_mean": 49.95,
+      "target_mean": 50.32,
       "target_median": 50.0,
       "target_high": 56.0,
       "target_low": 40.0
@@ -1224,13 +1224,13 @@
       "trailing": 17.0,
       "forward": 15.0,
       "analysts": 24,
-      "target_mean": 364.33,
+      "target_mean": 364.83,
       "target_median": 363.5,
       "target_high": 425.0,
       "target_low": 329.0
     },
     "AZN": {
-      "trailing": 24.5,
+      "trailing": 24.9,
       "forward": 15.4,
       "analysts": 12,
       "target_mean": 212.09,
@@ -1241,9 +1241,9 @@
     "CLS": {
       "trailing": 20.3,
       "forward": 10.9,
-      "analysts": 20,
-      "target_mean": 454.3,
-      "target_median": 451.5,
+      "analysts": 21,
+      "target_mean": 450.29,
+      "target_median": 450.0,
       "target_high": 535.0,
       "target_low": 340.0
     },
@@ -1251,8 +1251,8 @@
       "trailing": 17.2,
       "forward": 11.0,
       "analysts": 16,
-      "target_mean": 306.06,
-      "target_median": 308.5,
+      "target_mean": 306.19,
+      "target_median": 309.5,
       "target_high": 345.0,
       "target_low": 226.0
     },
@@ -1260,13 +1260,13 @@
       "trailing": 10.6,
       "forward": 9.4,
       "analysts": 35,
-      "target_mean": 57.08,
+      "target_mean": 56.99,
       "target_median": 58.0,
       "target_high": 80.0,
       "target_low": 36.0
     },
     "BA": {
-      "trailing": 16.1,
+      "trailing": 15.7,
       "forward": 75.5,
       "analysts": 27,
       "target_mean": 232.7,
@@ -1278,7 +1278,7 @@
       "trailing": 27.4,
       "forward": 26.4,
       "analysts": 25,
-      "target_mean": 100.8,
+      "target_mean": 101.08,
       "target_median": 100.0,
       "target_high": 112.0,
       "target_low": 88.0
@@ -1323,13 +1323,13 @@
       "trailing": 32.2,
       "forward": 9.4,
       "analysts": 24,
-      "target_mean": 975.88,
+      "target_mean": 957.96,
       "target_median": 1000.0,
       "target_high": 1588.0,
       "target_low": 520.0
     },
     "ENPH": {
-      "trailing": 32.8,
+      "trailing": 32.3,
       "forward": 17.4,
       "analysts": 25,
       "target_mean": 38.06,
@@ -1341,8 +1341,8 @@
       "trailing": 34.8,
       "forward": 25.0,
       "analysts": 38,
-      "target_mean": 458.29,
-      "target_median": 463.98,
+      "target_mean": 460.55,
+      "target_median": 465.0,
       "target_high": 500.0,
       "target_low": 358.0
     },
@@ -1365,7 +1365,7 @@
       "target_low": 12.0
     },
     "CAKE": {
-      "trailing": 23.0,
+      "trailing": 22.9,
       "forward": 18.6,
       "analysts": 15,
       "target_mean": 106.93,
@@ -1377,7 +1377,7 @@
       "trailing": 23.9,
       "forward": 14.6,
       "analysts": 22,
-      "target_mean": 20.47,
+      "target_mean": 20.38,
       "target_median": 19.4,
       "target_high": 30.0,
       "target_low": 12.0
@@ -1386,7 +1386,7 @@
       "trailing": 19.0,
       "forward": 14.4,
       "analysts": 29,
-      "target_mean": 49.82,
+      "target_mean": 49.89,
       "target_median": 49.0,
       "target_high": 60.0,
       "target_low": 41.0
@@ -1401,10 +1401,10 @@
       "target_low": 190.0
     },
     "PG": {
-      "trailing": 26.2,
+      "trailing": 25.9,
       "forward": 23.4,
       "analysts": 23,
-      "target_mean": 180.74,
+      "target_mean": 181.39,
       "target_median": 186.0,
       "target_high": 205.0,
       "target_low": 151.0
@@ -1413,7 +1413,7 @@
       "trailing": 23.6,
       "forward": 18.7,
       "analysts": 54,
-      "target_mean": 634.7,
+      "target_mean": 634.14,
       "target_median": 630.0,
       "target_high": 870.0,
       "target_low": 440.0
@@ -1437,16 +1437,16 @@
       "target_low": 685.0
     },
     "HOOD": {
-      "trailing": 33.7,
-      "forward": 22.4,
-      "analysts": 31,
-      "target_mean": 118.52,
-      "target_median": 115.0,
+      "trailing": 33.4,
+      "forward": 22.6,
+      "analysts": 32,
+      "target_mean": 116.53,
+      "target_median": 112.0,
       "target_high": 170.0,
       "target_low": 59.0
     },
     "SKHY": {
-      "trailing": 7.3,
+      "trailing": 7.6,
       "forward": 3.3,
       "analysts": 14,
       "target_mean": 238.14,
@@ -1455,7 +1455,7 @@
       "target_low": 129.0
     },
     "APH": {
-      "trailing": 34.2,
+      "trailing": 33.6,
       "forward": 21.4,
       "analysts": 19,
       "target_mean": 105.11,
@@ -1467,8 +1467,8 @@
       "trailing": 224.4,
       "forward": 63.1,
       "analysts": 40,
-      "target_mean": 267.73,
-      "target_median": 265.0,
+      "target_mean": 264.9,
+      "target_median": 260.0,
       "target_high": 500.0,
       "target_low": 125.0
     },
@@ -1485,8 +1485,8 @@
       "trailing": 29.4,
       "forward": 16.1,
       "analysts": 30,
-      "target_mean": 334.73,
-      "target_median": 345.0,
+      "target_mean": 330.07,
+      "target_median": 337.5,
       "target_high": 435.0,
       "target_low": 204.0
     },
@@ -1494,7 +1494,7 @@
       "trailing": 33.4,
       "forward": 26.9,
       "analysts": 32,
-      "target_mean": 41.34,
+      "target_mean": 41.31,
       "target_median": 40.0,
       "target_high": 53.0,
       "target_low": 32.0
@@ -1502,9 +1502,9 @@
     "FTNT": {
       "trailing": 62.0,
       "forward": 48.6,
-      "analysts": 36,
-      "target_mean": 150.37,
-      "target_median": 141.5,
+      "analysts": 37,
+      "target_mean": 152.76,
+      "target_median": 143.0,
       "target_high": 240.0,
       "target_low": 110.0
     },
@@ -1512,8 +1512,8 @@
       "trailing": 34.3,
       "forward": 28.2,
       "analysts": 40,
-      "target_mean": 733.46,
-      "target_median": 735.0,
+      "target_mean": 734.78,
+      "target_median": 740.0,
       "target_high": 800.0,
       "target_low": 570.0
     },
@@ -1527,7 +1527,7 @@
       "target_low": 9.0
     },
     "AAPL": {
-      "trailing": 37.6,
+      "trailing": 36.6,
       "forward": 31.9,
       "analysts": 38,
       "target_mean": 350.33,
@@ -1572,10 +1572,10 @@
       "target_low": 10.0
     },
     "XOM": {
-      "trailing": 15.9,
+      "trailing": 15.4,
       "forward": 12.7,
       "analysts": 23,
-      "target_mean": 183.35,
+      "target_mean": 183.57,
       "target_median": 182.0,
       "target_high": 213.0,
       "target_low": 162.0
@@ -1584,7 +1584,7 @@
       "trailing": null,
       "forward": -59.4,
       "analysts": 19,
-      "target_mean": 166.05,
+      "target_mean": 168.84,
       "target_median": 175.0,
       "target_high": 305.0,
       "target_low": 45.0
@@ -1602,7 +1602,7 @@
       "trailing": 21.6,
       "forward": 17.1,
       "analysts": 12,
-      "target_mean": 71.17,
+      "target_mean": 70.92,
       "target_median": 68.5,
       "target_high": 87.0,
       "target_low": 65.0
@@ -1619,8 +1619,8 @@
     "PLTR": {
       "trailing": 134.4,
       "forward": 79.6,
-      "analysts": 31,
-      "target_mean": 222.58,
+      "analysts": 32,
+      "target_mean": 224.06,
       "target_median": 235.0,
       "target_high": 274.0,
       "target_low": 80.0
@@ -1629,8 +1629,8 @@
       "trailing": 43.3,
       "forward": 15.2,
       "analysts": 25,
-      "target_mean": 93.68,
-      "target_median": 90.0,
+      "target_mean": 93.48,
+      "target_median": 87.0,
       "target_high": 125.0,
       "target_low": 70.0
     },
@@ -1638,22 +1638,22 @@
       "trailing": 36.8,
       "forward": 9.0,
       "analysts": 26,
-      "target_mean": 29.91,
+      "target_mean": 29.68,
       "target_median": 29.5,
       "target_high": 37.0,
-      "target_low": 24.0
+      "target_low": 23.0
     },
     "CAT": {
       "trailing": 22.4,
-      "forward": 17.8,
+      "forward": 17.7,
       "analysts": 26,
-      "target_mean": 778.18,
+      "target_mean": 774.76,
       "target_median": 770.5,
       "target_high": 1013.0,
       "target_low": 575.0
     },
     "MCD": {
-      "trailing": 22.4,
+      "trailing": 22.1,
       "forward": 20.7,
       "analysts": 30,
       "target_mean": 298.7,
@@ -1662,7 +1662,7 @@
       "target_low": 230.0
     },
     "ET": {
-      "trailing": 12.6,
+      "trailing": 12.4,
       "forward": 10.5,
       "analysts": 23,
       "target_mean": 24.66,
@@ -1683,13 +1683,13 @@
       "trailing": 641.7,
       "forward": 56.2,
       "analysts": 39,
-      "target_mean": 252.42,
+      "target_mean": 253.03,
       "target_median": 245.0,
       "target_high": 800.0,
       "target_low": 70.0
     },
     "ANET": {
-      "trailing": 60.6,
+      "trailing": 58.9,
       "forward": 37.3,
       "analysts": 29,
       "target_mean": 249.65,
@@ -1700,14 +1700,14 @@
     "ALAB": {
       "trailing": 95.1,
       "forward": 33.3,
-      "analysts": 23,
-      "target_mean": 327.66,
-      "target_median": 315.0,
+      "analysts": 24,
+      "target_mean": 326.3,
+      "target_median": 313.0,
       "target_high": 465.0,
       "target_low": 200.0
     },
     "LLY": {
-      "trailing": 42.7,
+      "trailing": 43.0,
       "forward": 25.7,
       "analysts": 30,
       "target_mean": 1528.23,
@@ -1716,7 +1716,7 @@
       "target_low": 960.0
     },
     "SHOP": {
-      "trailing": 101.7,
+      "trailing": 102.3,
       "forward": 67.2,
       "analysts": 50,
       "target_mean": 177.72,
@@ -1734,7 +1734,7 @@
       "target_low": 46.0
     },
     "DIS": {
-      "trailing": 22.9,
+      "trailing": 22.5,
       "forward": 15.0,
       "analysts": 32,
       "target_mean": 138.43,
@@ -1764,8 +1764,8 @@
       "trailing": 9.7,
       "forward": 11.0,
       "analysts": 13,
-      "target_mean": 44.59,
-      "target_median": 43.82,
+      "target_mean": 44.75,
+      "target_median": 43.93,
       "target_high": 62.19,
       "target_low": 38.27
     },
@@ -1773,13 +1773,13 @@
       "trailing": 5.9,
       "forward": 2.6,
       "analysts": 24,
-      "target_mean": 223.07,
+      "target_mean": 220.45,
       "target_median": 228.12,
       "target_high": 375.0,
       "target_low": 85.0
     },
     "WDC": {
-      "trailing": 12.8,
+      "trailing": 13.4,
       "forward": 9.2,
       "analysts": 24,
       "target_mean": 569.5,
@@ -1788,10 +1788,10 @@
       "target_low": 300.0
     },
     "APP": {
-      "trailing": 33.1,
+      "trailing": 30.3,
       "forward": 23.4,
       "analysts": 34,
-      "target_mean": 487.16,
+      "target_mean": 488.92,
       "target_median": 470.0,
       "target_high": 655.0,
       "target_low": 347.0
@@ -1800,13 +1800,13 @@
       "trailing": 78.7,
       "forward": 26.6,
       "analysts": 16,
-      "target_mean": 131.06,
-      "target_median": 135.0,
+      "target_mean": 130.62,
+      "target_median": 133.5,
       "target_high": 140.0,
       "target_low": 110.0
     },
     "AXON": {
-      "trailing": 141.7,
+      "trailing": 133.2,
       "forward": 47.2,
       "analysts": 20,
       "target_mean": 521.85,
@@ -1827,13 +1827,13 @@
       "trailing": null,
       "forward": 13.1,
       "analysts": 36,
-      "target_mean": 25.62,
+      "target_mean": 25.54,
       "target_median": 24.0,
       "target_high": 58.0,
       "target_low": 16.0
     },
     "ABNB": {
-      "trailing": 34.6,
+      "trailing": 34.2,
       "forward": 29.0,
       "analysts": 40,
       "target_mean": 208.38,
@@ -1869,10 +1869,10 @@
       "target_low": 12.0
     },
     "VST": {
-      "trailing": 18.9,
+      "trailing": 18.3,
       "forward": 14.2,
       "analysts": 23,
-      "target_mean": 198.1,
+      "target_mean": 197.83,
       "target_median": 191.0,
       "target_high": 270.0,
       "target_low": 109.0
@@ -1896,10 +1896,10 @@
       "target_low": 69.0
     },
     "ONON": {
-      "trailing": 17.4,
+      "trailing": 17.5,
       "forward": 13.8,
       "analysts": 31,
-      "target_mean": 42.45,
+      "target_mean": 42.51,
       "target_median": 40.95,
       "target_high": 62.26,
       "target_low": 19.98
@@ -1950,7 +1950,7 @@
       "target_low": 109.0
     },
     "COHR": {
-      "trailing": 60.7,
+      "trailing": 59.5,
       "forward": 18.6,
       "analysts": 26,
       "target_mean": 368.96,
@@ -1968,16 +1968,16 @@
       "target_low": 105.0
     },
     "AMAT": {
-      "trailing": 26.0,
+      "trailing": 25.9,
       "forward": 13.2,
       "analysts": 35,
-      "target_mean": 543.11,
+      "target_mean": 539.69,
       "target_median": 560.0,
       "target_high": 800.0,
       "target_low": 370.0
     },
     "ADI": {
-      "trailing": 36.0,
+      "trailing": 35.5,
       "forward": 18.5,
       "analysts": 32,
       "target_mean": 441.66,
@@ -2004,7 +2004,7 @@
       "target_low": 130.0
     },
     "EL": {
-      "trailing": 107.6,
+      "trailing": 105.5,
       "forward": 26.4,
       "analysts": 29,
       "target_mean": 117.78,
@@ -2031,10 +2031,10 @@
       "target_low": 79.0
     },
     "NVDA": {
-      "trailing": 15.2,
+      "trailing": 14.8,
       "forward": 8.5,
       "analysts": 58,
-      "target_mean": 232.07,
+      "target_mean": 231.21,
       "target_median": 230.0,
       "target_high": 350.0,
       "target_low": 135.0
@@ -2043,16 +2043,16 @@
       "trailing": 14.1,
       "forward": 9.8,
       "analysts": 54,
-      "target_mean": 245.49,
+      "target_mean": 244.93,
       "target_median": 240.0,
       "target_high": 475.0,
       "target_low": 145.0
     },
     "CRWD": {
-      "trailing": 2126.2,
+      "trailing": 1962.6,
       "forward": 153.7,
-      "analysts": 48,
-      "target_mean": 255.62,
+      "analysts": 49,
+      "target_mean": 256.42,
       "target_median": 260.0,
       "target_high": 320.0,
       "target_low": 174.0
@@ -2060,14 +2060,14 @@
     "OKTA": {
       "trailing": 99.9,
       "forward": 51.1,
-      "analysts": 41,
-      "target_mean": 226.9,
+      "analysts": 42,
+      "target_mean": 227.45,
       "target_median": 230.0,
       "target_high": 260.0,
       "target_low": 177.0
     },
     "BBY": {
-      "trailing": 13.7,
+      "trailing": 13.3,
       "forward": 13.0,
       "analysts": 21,
       "target_mean": 100.19,
@@ -2085,7 +2085,7 @@
       "target_low": 90.0
     },
     "DLTR": {
-      "trailing": 18.3,
+      "trailing": 17.9,
       "forward": 18.9,
       "analysts": 27,
       "target_mean": 153.85,
@@ -2106,8 +2106,8 @@
       "trailing": 11.8,
       "forward": 14.0,
       "analysts": 33,
-      "target_mean": 96.08,
-      "target_median": 97.0,
+      "target_mean": 95.84,
+      "target_median": 96.0,
       "target_high": 115.0,
       "target_low": 66.0
     },
@@ -2132,9 +2132,9 @@
     "S": {
       "trailing": null,
       "forward": 70.4,
-      "analysts": 29,
-      "target_mean": 32.38,
-      "target_median": 33.0,
+      "analysts": 30,
+      "target_mean": 32.63,
+      "target_median": 34.0,
       "target_high": 40.0,
       "target_low": 20.0
     },
@@ -2148,12 +2148,12 @@
       "target_low": 325.0
     },
     "PANW": {
-      "trailing": 855.2,
+      "trailing": 812.4,
       "forward": 98.9,
-      "analysts": 53,
-      "target_mean": 431.21,
-      "target_median": 430.0,
-      "target_high": 550.0,
+      "analysts": 54,
+      "target_mean": 433.59,
+      "target_median": 431.5,
+      "target_high": 560.0,
       "target_low": 190.0
     },
     "MDB": {
@@ -2211,7 +2211,7 @@
       "target_low": 170.0
     },
     "LULU": {
-      "trailing": 8.0,
+      "trailing": 8.2,
       "forward": 12.1,
       "analysts": 28,
       "target_mean": 95.0,
@@ -2220,7 +2220,7 @@
       "target_low": 44.0
     },
     "ORCL": {
-      "trailing": 20.6,
+      "trailing": 20.5,
       "forward": 11.1,
       "analysts": 40,
       "target_mean": 204.36,
@@ -2229,10 +2229,10 @@
       "target_low": 100.0
     },
     "ADBE": {
-      "trailing": 11.2,
+      "trailing": 11.1,
       "forward": 6.7,
-      "analysts": 32,
-      "target_mean": 232.0,
+      "analysts": 33,
+      "target_mean": 233.0,
       "target_median": 220.0,
       "target_high": 360.0,
       "target_low": 140.0
@@ -2265,7 +2265,7 @@
       "target_low": 111.0
     },
     "LOW": {
-      "trailing": 18.3,
+      "trailing": 18.1,
       "forward": 17.3,
       "analysts": 33,
       "target_mean": 250.06,
@@ -2301,7 +2301,7 @@
       "target_low": 135.0
     },
     "VG": {
-      "trailing": 5.4,
+      "trailing": 5.1,
       "forward": 6.6,
       "analysts": 19,
       "target_mean": 17.26,
@@ -2321,14 +2321,14 @@
     "FIG": {
       "trailing": null,
       "forward": 36.8,
-      "analysts": 11,
-      "target_mean": 25.32,
-      "target_median": 24.0,
+      "analysts": 12,
+      "target_mean": 24.29,
+      "target_median": 23.5,
       "target_high": 34.0,
-      "target_low": 20.0
+      "target_low": 13.0
     },
     "BRK-B": {
-      "trailing": 16.1,
+      "trailing": 15.9,
       "forward": 25.3,
       "analysts": 3,
       "target_mean": 564.67,
@@ -2337,11 +2337,11 @@
       "target_low": 510.0
     },
     "ETN": {
-      "trailing": 33.5,
+      "trailing": 33.1,
       "forward": 20.5,
       "analysts": 26,
-      "target_mean": 441.04,
-      "target_median": 452.5,
+      "target_mean": 436.46,
+      "target_median": 446.69,
       "target_high": 556.0,
       "target_low": 333.0
     },
@@ -2349,16 +2349,16 @@
       "trailing": null,
       "forward": 3.4,
       "analysts": 15,
-      "target_mean": 215.27,
+      "target_mean": 208.6,
       "target_median": 180.0,
       "target_high": 435.0,
-      "target_low": 105.0
+      "target_low": 75.0
     },
     "BROS": {
-      "trailing": 43.2,
+      "trailing": 42.1,
       "forward": 28.1,
       "analysts": 26,
-      "target_mean": 53.73,
+      "target_mean": 53.62,
       "target_median": 53.0,
       "target_high": 79.0,
       "target_low": 29.0
@@ -2366,9 +2366,9 @@
     "NET": {
       "trailing": null,
       "forward": 193.1,
-      "analysts": 33,
-      "target_mean": 376.14,
-      "target_median": 384.0,
+      "analysts": 34,
+      "target_mean": 379.31,
+      "target_median": 389.0,
       "target_high": 500.0,
       "target_low": 203.0
     },
@@ -2376,16 +2376,16 @@
       "trailing": 47.5,
       "forward": 28.1,
       "analysts": 31,
-      "target_mean": 111.58,
+      "target_mean": 111.48,
       "target_median": 111.0,
       "target_high": 141.0,
       "target_low": 82.0
     },
     "ALK": {
       "trailing": null,
-      "forward": 15.1,
-      "analysts": 16,
-      "target_mean": 52.88,
+      "forward": 14.7,
+      "analysts": 15,
+      "target_mean": 53.07,
       "target_median": 52.0,
       "target_high": 78.0,
       "target_low": 33.0
@@ -2409,20 +2409,20 @@
       "target_low": 186.0
     },
     "FITB": {
-      "trailing": 15.6,
+      "trailing": 15.4,
       "forward": 9.4,
       "analysts": 22,
-      "target_mean": 60.65,
-      "target_median": 61.0,
+      "target_mean": 60.47,
+      "target_median": 60.5,
       "target_high": 67.0,
       "target_low": 54.0
     },
     "RF": {
-      "trailing": 9.5,
+      "trailing": 9.4,
       "forward": 8.5,
       "analysts": 21,
-      "target_mean": 31.05,
-      "target_median": 31.0,
+      "target_mean": 30.97,
+      "target_median": 30.0,
       "target_high": 35.0,
       "target_low": 27.0
     },
@@ -2439,7 +2439,7 @@
       "trailing": 137.4,
       "forward": 15.3,
       "analysts": 26,
-      "target_mean": 161.45,
+      "target_mean": 161.6,
       "target_median": 165.0,
       "target_high": 186.0,
       "target_low": 105.0
@@ -2472,7 +2472,7 @@
       "target_low": 95.0
     },
     "FIVE": {
-      "trailing": 16.2,
+      "trailing": 16.0,
       "forward": 16.9,
       "analysts": 24,
       "target_mean": 301.62,
@@ -2484,7 +2484,7 @@
       "trailing": 50.5,
       "forward": 16.0,
       "analysts": 21,
-      "target_mean": 375.12,
+      "target_mean": 373.21,
       "target_median": 375.0,
       "target_high": 550.0,
       "target_low": 262.0
@@ -2493,7 +2493,7 @@
       "trailing": 20.7,
       "forward": 11.1,
       "analysts": 17,
-      "target_mean": 21.21,
+      "target_mean": 21.26,
       "target_median": 20.0,
       "target_high": 41.5,
       "target_low": 16.0
@@ -2511,8 +2511,8 @@
       "trailing": 57.0,
       "forward": 11.4,
       "analysts": 17,
-      "target_mean": 143.29,
-      "target_median": 145.0,
+      "target_mean": 144.06,
+      "target_median": 150.0,
       "target_high": 160.0,
       "target_low": 125.0
     },
@@ -2535,7 +2535,7 @@
       "target_low": 52.0
     },
     "CHWY": {
-      "trailing": 37.1,
+      "trailing": 36.0,
       "forward": 14.0,
       "analysts": 23,
       "target_mean": 30.83,
@@ -2546,9 +2546,9 @@
     "LEN": {
       "trailing": 18.6,
       "forward": 9.0,
-      "analysts": 16,
-      "target_mean": 70.06,
-      "target_median": 63.0,
+      "analysts": 15,
+      "target_mean": 65.47,
+      "target_median": 61.0,
       "target_high": 115.0,
       "target_low": 48.0
     },
@@ -2556,8 +2556,8 @@
       "trailing": 11.4,
       "forward": 11.0,
       "analysts": 14,
-      "target_mean": 50.64,
-      "target_median": 49.0,
+      "target_mean": 49.93,
+      "target_median": 47.5,
       "target_high": 70.0,
       "target_low": 37.0
     },
@@ -2565,13 +2565,13 @@
       "trailing": null,
       "forward": 9.8,
       "analysts": 18,
-      "target_mean": 34.21,
+      "target_mean": 33.77,
       "target_median": 33.0,
       "target_high": 45.0,
       "target_low": 27.0
     },
     "PAYX": {
-      "trailing": 21.8,
+      "trailing": 21.4,
       "forward": 17.2,
       "analysts": 16,
       "target_mean": 117.44,
@@ -2583,22 +2583,22 @@
       "trailing": 97.8,
       "forward": 54.0,
       "analysts": 7,
-      "target_mean": 10.8,
+      "target_mean": 11.36,
       "target_median": 11.0,
-      "target_high": 13.0,
-      "target_low": 6.6
+      "target_high": 15.0,
+      "target_low": 8.0
     },
     "DRI": {
       "trailing": 23.8,
       "forward": 19.7,
-      "analysts": 27,
-      "target_mean": 244.3,
-      "target_median": 250.0,
-      "target_high": 280.0,
+      "analysts": 26,
+      "target_mean": 252.88,
+      "target_median": 260.0,
+      "target_high": 295.0,
       "target_low": 163.0
     },
     "COST": {
-      "trailing": 47.5,
+      "trailing": 46.5,
       "forward": 41.5,
       "analysts": 36,
       "target_mean": 1117.44,
@@ -2610,17 +2610,17 @@
       "trailing": 13.8,
       "forward": 12.2,
       "analysts": 27,
-      "target_mean": 34.3,
+      "target_mean": 35.53,
       "target_median": 35.0,
-      "target_high": 43.0,
+      "target_high": 45.0,
       "target_low": 23.0
     },
     "MU": {
-      "trailing": 7.3,
+      "trailing": 7.8,
       "forward": 3.9,
       "analysts": 45,
-      "target_mean": 1352.8,
-      "target_median": 1480.0,
+      "target_mean": 1298.69,
+      "target_median": 1200.0,
       "target_high": 3000.0,
       "target_low": 361.0
     },
@@ -2628,22 +2628,22 @@
       "trailing": 8.5,
       "forward": 14.7,
       "analysts": 16,
-      "target_mean": 54.02,
+      "target_mean": 54.09,
       "target_median": 53.0,
       "target_high": 65.0,
       "target_low": 47.0
     },
     "NKE": {
-      "trailing": 15.3,
-      "forward": 24.0,
+      "trailing": 17.8,
+      "forward": 24.7,
       "analysts": 38,
-      "target_mean": 36.11,
+      "target_mean": 35.99,
       "target_median": 34.4,
       "target_high": 60.0,
       "target_low": 19.0
     },
     "FDXF": {
-      "trailing": 35.5,
+      "trailing": 35.2,
       "forward": 23.5,
       "analysts": 16,
       "target_mean": 144.31,
